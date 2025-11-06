@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 
-# 4. Preço vs Quantidade
+# 4. Preço x Quantidade
 precos = [50, 120, 300, 80, 20]
 estoque_itens = [80, 25, 10, 70, 150]
 

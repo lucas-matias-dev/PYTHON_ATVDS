@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 
-# 2. Comparação de Produtos
+# 2. Comparacao de Prod
 produtos = ['Teclado', 'Mouse', 'Monitor', 'Webcam']
 quantidades = [50, 75, 30, 60]
 

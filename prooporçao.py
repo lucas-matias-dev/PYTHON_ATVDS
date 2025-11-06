@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 
-# 3. Proporção de Categorias
+# 3. Proporção de Catg
 categorias = ['Eletrônicos', 'Vestuário', 'Alimentos']
 valores = [15000, 8000, 5000]
 
